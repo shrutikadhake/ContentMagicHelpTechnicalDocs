@@ -1,0 +1,34 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<CatapultTarget
+  Version="2"
+  Comment="New Target"
+  Type="PDF"
+  Destinations=""
+  ShowMadCapBacklink="true"
+  GlossaryTermConversion="marked"
+  MasterToc="/Project/TOCs/User Guide.fltoc"
+  ConditionTagExpression="exclude[Default.ScreenOnly or Default.Web]">
+  <PrintedOutput
+    CollapseMargins="true"
+    GenerateTOCProxy="true"
+    GenerateIndexProxy="true"
+    GenerateGlossaryProxy="true"
+    OutputFormat="docx" />
+  <PDF
+    Tagged="true"
+    TitleBar="DocumentTitle"
+    InitialMagnification="75" />
+  <DocumentProperties
+    Title="[%=General.ProductName%] User Guide"
+    Author="Tech Writer's Tribe" />
+  <Destinations>
+    <Destination
+      Link="/Project/Destinations/CMPublish.fldes"
+      Publish="true"
+      IsResource="false" />
+  </Destinations>
+  <Variables>
+    <Variable
+      Name="General/GuideName">User Guide</Variable>
+  </Variables>
+</CatapultTarget>

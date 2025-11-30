@@ -1,0 +1,56 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<CatapultTarget
+  Version="2"
+  Comment="New Target"
+  Type="WebHelp2"
+  Destinations=""
+  ShowMadCapBacklink="true"
+  GlossaryTermConversion="marked"
+  DefaultUrl="/Content/Home.htm"
+  MasterToc="/Project/TOCs/Online.fltoc"
+  MasterStylesheet="/Content/Resources/Stylesheets/ContentMagicCustom.css"
+  MasterStylesheetOverride="false"
+  OutputFile="ContentMagicOnlineHelp"
+  OutputFolder="C:\CMBuild"
+  DisableAutoSync="true"
+  Skin="/Project/Skins/Side-Navigation.flskn"
+  TopicToolbarSkin="/Project/Skins/TopicToolbar.flskn"
+  FaviconSkin="/Project/Skins/CMFavicon.flskn"
+  ConditionTagExpression="exclude[Default.PrintOnly]"
+  SearchEngine="MadCapSearch"
+  PartialWordSearch="false"
+  MasterPage="/Content/Resources/TemplatePages/CMTopicTemplate.flmsp"
+  SearchFilterSet="/Project/Advanced/ContentMagicGuides.flsfs">
+  <PrintedOutput
+    CollapseMargins="true"
+    GenerateTOCProxy="true"
+    GenerateIndexProxy="true"
+    GenerateGlossaryProxy="true"
+    OutputFormat="doc" />
+  <PDF
+    Tagged="true"
+    TitleBar="DocumentTitle" />
+  <Destinations>
+    <Destination
+      Link="/Project/Destinations/CMPublish.fldes"
+      Publish="true"
+      IsResource="false" />
+  </Destinations>
+  <Elasticsearch
+    Guid="a40c2a53-1272-423f-b7e8-86781c8d793f" />
+  <MicroContentSearch>
+    <FeaturedSnippets
+      type="SelectedFiles"
+      numberOfResults="1">
+      <microContentSubset>
+        <file
+          link="/Content/Resources/MicroContent/ContentMagic.flmco" />
+      </microContentSubset>
+    </FeaturedSnippets>
+    <KnowledgePanel
+      type="Empty"
+      numberOfResults="1">
+      <microContentSubset />
+    </KnowledgePanel>
+  </MicroContentSearch>
+</CatapultTarget>
